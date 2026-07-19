@@ -1,38 +1,8 @@
-* {
-    box-sizing: border-box;
-    padding: 0;
-    margin: 0;
-}
+/* pricing.css — page-specific styles for the Pricing page
+   (header, nav, logo, and footer now live in global.css) */
 
 body {
     padding-bottom: 6rem;
-}
-
-.desktop-nav-links {
-    display: none;
-}
-
-.mobile-nav-links {
-    padding: 0.5rem 0.5rem;
-    background-color: cornsilk;
-    display: flex;
-    flex-direction: column;
-    gap: 0.5rem;
-}
-
-a {
-    text-decoration: none;
-    color: black;
-    font-size: 20px;
-    display: block;
-}
-
-a:hover {
-    text-decoration: underline;
-}
-
-ul {
-    list-style: none;
 }
 
 .pricing {
@@ -41,11 +11,15 @@ ul {
 
 .pricing-container {
     display: flex;
-    flex-direction: column; 
+    flex-direction: column;
     gap: 2rem;
     color: aliceblue;
     line-height: 2rem;
     font-size: 20px;
+}
+
+.pricing-container h3 {
+    color: aliceblue;
 }
 
 .pricing-container a {
@@ -55,62 +29,35 @@ ul {
     height: 3rem;
     padding: 0.5rem 0.5rem;
     border-radius: 10px;
-    white-space:nowrap;
+    white-space: nowrap;
+    display: block;
+}
+
+.pricing-container a:hover {
+    text-decoration: underline;
 }
 
 @media (min-width: 1000px) {
-    .desktop-nav-links {
-    display: block;
-    margin: 2rem 0;
-    padding: 0.5rem 0.5rem;
-    background-color: cornsilk;
-    display: flex;
-    flex-direction: column;
-    gap: 0.5rem;
-    }
-
-    .mobile-nav-links {
-        display: none;
-    }
     .pricing {
-    padding: 4rem 0.5rem;
+        padding: 4rem 0.5rem;
     }
 
     .pricing-container {
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    gap: 2rem;
-    color: aliceblue;
-    line-height: 3rem;
-    font-size: 20px;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        gap: 2rem;
+        color: aliceblue;
+        line-height: 3rem;
+        font-size: 20px;
     }
 
-    a {
-    text-decoration: none;
-    color: black;
-    font-size: 20px;
-    display: block;
-   
-   }
-
-    a:hover {
-    text-decoration: underline;
-
+    .pricing-container a {
+        color: aliceblue;
+        width: 50%;
+        height: 20%;
+        white-space: nowrap;
+        padding: 0.2rem 0.5rem;
+        border-radius: 10px;
     }
-
-    ul {
-    list-style: none;
-    }
-    
-   .pricing-container a {
-    color: aliceblue;
-    width: 50%;
-    height: 20%;
-    white-space: nowrap;
-    padding: 0.2rem 0.5rem;
-    border-radius: 10px;
-   }
-   
 }
-

@@ -11,8 +11,6 @@
     height: 70%;
     border-radius: 50%;
     margin: 4rem 0;
-   
-   
 }
 
 .book {
@@ -43,6 +41,14 @@
     background-position: center;
     background-size: cover;
     height: 100vh;
+    width: 100%;
+}
+
+.services {
+    background-image: url(../images/naya\ image\ 3.jpeg);
+    background-position: center;
+    background-size: cover;
+    min-height: 60vh;
     width: 100%;
 }
 
@@ -84,6 +90,14 @@
     background-position: center;
     background-size: cover;
     height: 100vh;
+    width: 100%;
+    }
+
+    .services {
+    background-image: url(../images/naya\ image\ 3.jpeg);
+    background-position: center;
+    background-size: cover;
+    min-height: 60vh;
     width: 100%;
     }
 

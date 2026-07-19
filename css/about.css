@@ -1,41 +1,8 @@
-* {
-    box-sizing: border-box;
-    padding: 0;
-    margin: 0;
-}
-
-.desktop-nav-links {
-    display: none;
-}
-
-.mobile-nav-links {
-    padding: 0.5rem 0.5rem;
-    background-color: cornsilk;
-    display: flex;
-    flex-direction: column;
-    gap: 0.5rem;
-}
-
-a {
-    text-decoration: none;
-    color: black;
-    font-size: 20px;
-    display: block;
-   
-}
-
-a:hover {
-    text-decoration: underline;
-
-}
-
-.mobile-nav-links ul {
-    list-style: none;
-   
-}
+/* about.css — page-specific styles for the About page
+   (header, nav, logo, and footer now live in global.css) */
 
 .about {
-padding:1rem 1rem;
+    padding: 1rem 1rem;
 }
 
 .aboutintro {
@@ -46,83 +13,49 @@ padding:1rem 1rem;
     line-height: 1.5rem;
 }
 
-h2 {
+.aboutintro h2 {
     font-size: 20px;
     font-family: Arial, Helvetica, sans-serif;
     font-weight: 700;
     color: aliceblue;
 }
 
-p {
+.aboutintro p {
     font-family: Arial, Helvetica, sans-serif;
     color: aliceblue;
 }
 
-ul {
+.aboutintro ul {
     color: aliceblue;
 }
 
-@media (min-width :1000px) {
-    .desktop-nav-links {
-    display: block;
-    margin: 2rem 0;
-    padding: 0.5rem 0.5rem;
-    background-color: cornsilk;
-    display: flex;
-    flex-direction: column;
-    gap: 0.5rem;
-    }
-
-    .mobile-nav-links {
-        display: none;
-    }
-
-    a {
-    text-decoration: none;
-    color: black;
-    font-size: 20px;
-    display: block;
-   
-    }
-
-    a:hover {
-    text-decoration: underline;
-
-    }
-
-    .desktop-nav-links ul {
-    list-style: none;
-    }
-
+@media (min-width: 1000px) {
     .about {
-    padding:1rem 1rem;
-    
+        padding: 1rem 1rem;
     }
 
-   .aboutintro {
-    display: flex;
-    flex-direction: column;
-    gap: 2rem;
-    font-family: Arial, Helvetica, sans-serif;
-    line-height: 1.5rem;
+    .aboutintro {
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+        font-family: Arial, Helvetica, sans-serif;
+        line-height: 1.5rem;
     }
 
-    h2 {
-    font-size: 20px;
-    font-family: Arial, Helvetica, sans-serif;
-    font-weight: 700;
-    color: aliceblue;
+    .aboutintro h2 {
+        font-size: 20px;
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: 700;
+        color: aliceblue;
     }
 
-    p {
-    font-family: Arial, Helvetica, sans-serif;
-    color: aliceblue;
-    font-weight: 700;
+    .aboutintro p {
+        font-family: Arial, Helvetica, sans-serif;
+        color: aliceblue;
+        font-weight: 700;
     }
 
-    ul {
-    color: aliceblue;
+    .aboutintro ul {
+        color: aliceblue;
     }
-
 }
-    

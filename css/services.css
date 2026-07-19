@@ -1,119 +1,35 @@
-* {
-    box-sizing: border-box;
-    padding: 0;
-    margin: 0;
-}
-
-.desktop-nav-links {
-    display: none;
-}
-
-.mobile-nav-links {
-    margin: 2rem 0;
-    padding: 0.5rem 0.5rem;
-    display: flex;
-    flex-direction: column;
-    gap: 0.5rem;
-}
-
-.mobile-dropdown {
-    display: none; 
-    position: absolute;
-    top: 70%;
-    right: 1;
-   
-}
-
-a {
-    text-decoration: none;
-    color: aliceblue;
-    font-size: 20px;
-    display: block;
-}
-
-a:hover {
-    text-decoration: underline;
-
-}
-
-ul {
-    list-style: none;
-}
+/* services.css — page-specific styles for the Services page
+   (header, nav, logo, and footer now live in global.css.
+   The background photo now lives on the .services section
+   in images.css, so the shared cream body background shows
+   everywhere else on the page.) */
 
 .services1 {
     margin: 1rem 0.5rem;
+    padding-bottom: 4rem;
 }
 
 .services {
     padding: 2rem 1rem;
     border: 1px solid aliceblue;
-    color:aliceblue;
+    color: aliceblue;
     line-height: 2rem;
     font-weight: 800;
-}
-
-
-
-body {
-    background-image: url(../images/naya\ image\ 3.jpeg);
-    background-position: center;
-    padding-bottom: 4rem;
+    display: flex;
+    align-items: center;
 }
 
 @media (min-width: 1000px) {
-    .desktop-nav-links {
-    display: block;
-    margin: 2rem 0;
-    padding: 0.5rem 0.5rem;
-    display: flex;
-    flex-direction: column;
-    gap: 0.5rem;
-    }
-
-    .mobile-nav-links {
-        display: none;
-    }
-
-    .desktop-dropdown {
-    display: none; 
-    }
-
-    a {
-    text-decoration: none;
-    color: aliceblue;
-    font-size: 20px;
-    display: block;
-   
-    }
-
-    a:hover {
-    text-decoration: underline;
-
-    }
-
-    ul {
-    list-style: none;
-    }
-
-    body {
-    background-image: url(../images/naya\ image\ 3.jpeg);
-    background-position: center;
-    padding-bottom: 4rem;
-    }
-
     .services1 {
-    margin: 1rem 0.5rem;
-}
+        margin: 1rem 0.5rem;
+        padding-bottom: 4rem;
+    }
 
     .services {
-    padding: 2rem 1rem;
-    border: 1px solid aliceblue;
-    color:aliceblue;
-    line-height: 2rem;
-    font-weight: 800;
+        padding: 2rem 1rem;
+        border: 1px solid aliceblue;
+        color: aliceblue;
+        line-height: 2rem;
+        font-weight: 800;
+    }
 }
-
-  
-}
-
-
