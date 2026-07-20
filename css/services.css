@@ -1,12 +1,9 @@
-/* services.css — page-specific styles for the Services page
-   (header, nav, logo, and footer now live in global.css.
-   The background photo now lives on the .services section
-   in images.css, so the shared cream body background shows
-   everywhere else on the page.) */
 
 .services1 {
-    margin: 1rem 0.5rem;
-    padding-bottom: 4rem;
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+ 
 }
 
 .services {
@@ -17,12 +14,14 @@
     font-weight: 800;
     display: flex;
     align-items: center;
+   
 }
+
 
 @media (min-width: 1000px) {
     .services1 {
         margin: 1rem 0.5rem;
-        padding-bottom: 4rem;
+       
     }
 
     .services {

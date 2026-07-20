@@ -1,12 +1,11 @@
-/* contact.css — page-specific styles for the Contact page
-   (header, nav, logo, and footer now live in global.css) */
 
 .contact {
     min-height: 50%;
     display: flex;
     flex-direction: column;
-    gap: 2rem;
-    padding: 2rem 0.5rem;
+    align-items: center;
+    gap: 4rem;
+    padding: 4rem 2rem;
     color: aliceblue;
     font-size: 20px;
 }
@@ -30,15 +29,17 @@
         display: flex;
         flex-direction: column;
         gap: 2rem;
-        padding: 2rem 0.5rem;
+        padding: 2rem 4rem;
         color: aliceblue;
         font-size: 20px;
+        height: 100vh;
     }
 
     .contact div {
         display: flex;
         flex-direction: column;
         gap: 2rem;
+       
     }
 
     .contact div a {

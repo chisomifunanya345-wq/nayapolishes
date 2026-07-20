@@ -1,7 +1,4 @@
-/* =========================================================
-   GLOBAL STYLES — shared across every page
-   (header/logo/nav, footer, body background)
-   ========================================================= */
+
 
 * {
     box-sizing: border-box;
@@ -24,9 +21,8 @@ ul {
     list-style: none;
 }
 
-/* ---------------------------------------------------------
-   HEADER / LOGO
---------------------------------------------------------- */
+
+ 
 header {
     width: 100%;
     display: flex;
@@ -38,6 +34,7 @@ header {
     position: sticky;
     top: 0;
     z-index: 50;
+   
 }
 
 .logo {
@@ -53,9 +50,7 @@ header {
     display: block;
 }
 
-/* ---------------------------------------------------------
-   MOBILE NAV (default, < 768px)
---------------------------------------------------------- */
+
 .mobile-nav-links {
     display: flex;
     flex-direction: column;
@@ -109,6 +104,7 @@ header {
 --------------------------------------------------------- */
 .footer {
     margin: 0.5rem 0;
+    height: 5rem;
 }
 
 .footer-container {
@@ -173,7 +169,7 @@ header {
         padding: 0 4rem;
         position: sticky;
         top: 0;
-        z-index: 50;
+        z-index: 50; 
     }
 
     .desktop-dropdown {
@@ -226,6 +222,21 @@ header {
    DESKTOP (1000px and up)
    ========================================================= */
 @media (min-width: 1000px) {
+
+    header {
+    height: 45vh;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+    padding: 0.5rem 0.5rem;
+    position: sticky;
+    top: 0;
+    z-index: 50;
+   
+}
     .desktop-nav-links {
         display: flex;
         flex-direction: row;
@@ -233,7 +244,7 @@ header {
         align-items: center;
         gap: 2rem;
         padding: 4rem 0;
-        height: 40vh;
+        height: 2rem;
         width: 90%;
         position: relative;
         font-size: 20px;
@@ -280,7 +291,7 @@ header {
     }
 
     .footer-container {
-        padding: 0.5rem 0.5rem;
+        padding: 0.5rem 2rem;
     }
 
     .footer-bottom {

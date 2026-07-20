@@ -1,12 +1,12 @@
-/* pricing.css — page-specific styles for the Pricing page
-   (header, nav, logo, and footer now live in global.css) */
+
 
 body {
     padding-bottom: 6rem;
 }
 
 .pricing {
-    padding: 1rem 0.5rem;
+    padding: 0 2rem;
+    display: flex;
 }
 
 .pricing-container {
@@ -22,24 +22,40 @@ body {
     color: aliceblue;
 }
 
+
+
 .pricing-container a {
     color: aliceblue;
     background-color: brown;
-    width: 30%;
-    height: 3rem;
-    padding: 0.5rem 0.5rem;
+    padding: 0.5rem 2rem;
     border-radius: 10px;
-    white-space: nowrap;
-    display: block;
+    display: flex;
+    align-self: self-end;
+    
+   
+
 }
 
 .pricing-container a:hover {
-    text-decoration: underline;
+    text-decoration: none;
+    background-color: black;
 }
+@media(min-width:768px){
 
+    .pricing-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    color: aliceblue;
+    line-height: 2rem;
+    font-size: 20px;
+}
+}
 @media (min-width: 1000px) {
     .pricing {
-        padding: 4rem 0.5rem;
+        padding: 4rem 4rem;
     }
 
     .pricing-container {
@@ -54,7 +70,6 @@ body {
 
     .pricing-container a {
         color: aliceblue;
-        width: 50%;
         height: 20%;
         white-space: nowrap;
         padding: 0.2rem 0.5rem;

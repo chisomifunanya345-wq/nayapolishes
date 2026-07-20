@@ -1,5 +1,4 @@
-/* book-us.css — page-specific styles for the Book Us page
-   (header, nav, logo, and footer now live in global.css) */
+
 
 .desktopform {
     display: none;
@@ -9,47 +8,53 @@
     display: flex;
     flex-direction: column;
     gap: 1rem;
-    padding: 1rem 1rem;
+    padding: 1rem 0.5rem;
 }
 
 label {
     font-size: 20px;
     font-weight: 700;
-    color: aquamarine;
+    color: burlywood;
+    padding: 2rem;
 }
 
 textarea {
-    height: 30%;
-    width: 50%;
+    height: 50%;
+    width: 80%;
     border-radius: 10px;
 }
 
 input {
-    height: 3rem;
-    width: auto;
+    height: 4rem;
+    width: 80%;
     border-radius: 12px;
 }
 
 input::placeholder {
-    padding: 0.5rem 0.5rem;
+    padding: 0.5rem 1rem;
 }
 
 button {
     padding: 1rem 1rem;
     border-radius: 10px;
-    color: aquamarine;
+    
 }
 
 button a {
-    color: aquamarine;
+    color: burlywood;
+    
 }
 
 @media (min-width: 1000px) {
+    .book{
+        height:auto;
+    }
     .desktopform {
         display: flex;
         flex-direction: column;
         gap: 1rem;
-        padding: 1rem 1rem;
+        padding: 1rem 2rem;
+        height: 100vh;
     }
 
     .mobileform {
@@ -81,10 +86,10 @@ button a {
     button {
         padding: 1rem 1rem;
         border-radius: 10px;
-        color: aquamarine;
+      
     }
 
-    button a {
-        color: aquamarine;
-    }
+   
+
+   
 }
